@@ -1,0 +1,23 @@
+{
+  "pillars": [
+    {
+      "id": "maximum-profit",
+      "title": "Maximum Profit",
+      "description": "Earn competitive commissions ranging from 0.4% to 1.0% based on your sales volume. Higher tiers unlock additional benefits and trailing commissions for maximum earning potential.",
+      "icon": "chart-line"
+    },
+    {
+      "id": "superior-efficiency",
+      "title": "Superior Efficiency",
+      "description": "Close deals faster with our streamlined 5-minute digital closing process. Get paid within 7 days with our fast payout system, so you can focus on what matters—closing more deals.",
+      "icon": "zap"
+    },
+    {
+      "id": "legal-credibility",
+      "title": "Legal Credibility",
+      "description": "Every property comes with 100% UDS Estamp verification and title verification. Build trust with your clients through guaranteed legal security and transparent documentation.",
+      "icon": "shield-check"
+    }
+  ]
+}
+

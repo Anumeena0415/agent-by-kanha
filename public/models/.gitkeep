@@ -1,0 +1,4 @@
+# Place your GLB/GLTF 3D model file here
+# Expected file: land-demo.glb
+# The HeroWith3D component will automatically load this file
+

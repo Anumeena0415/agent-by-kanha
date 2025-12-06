@@ -1,0 +1,53 @@
+{
+  "resources": [
+    {
+      "id": "dashboard",
+      "title": "Partner Dashboard",
+      "description": "Track your sales, commissions, and performance metrics in real-time. Access client information and property details all in one place.",
+      "category": "dashboard",
+      "link": "/dashboard",
+      "image": "/images/dashboard-preview.jpg"
+    },
+    {
+      "id": "certification",
+      "title": "Vlands Certification Program",
+      "description": "Complete our comprehensive certification program to become a Vlands Certified Partner. Includes training on land investment, UDS documentation, and sales techniques.",
+      "category": "certification",
+      "link": "/certification",
+      "image": "/images/certification.jpg"
+    },
+    {
+      "id": "marketing-library",
+      "title": "Marketing Materials Library",
+      "description": "Access professional brochures, flyers, social media templates, and presentation decks. Customize with your branding and contact information.",
+      "category": "marketing",
+      "link": "/marketing",
+      "image": "/images/marketing-library.jpg"
+    },
+    {
+      "id": "crm-integration",
+      "title": "CRM Integration",
+      "description": "Seamlessly integrate Vlands listings with your existing CRM. Sync client data, track leads, and manage your pipeline efficiently.",
+      "category": "tools",
+      "link": "/tools/crm",
+      "image": "/images/crm-integration.jpg"
+    },
+    {
+      "id": "mobile-app",
+      "title": "Mobile Partner App",
+      "description": "Access your dashboard, view listings, and manage clients on the go with our mobile app. Available for iOS and Android.",
+      "category": "tools",
+      "link": "/tools/mobile",
+      "image": "/images/mobile-app.jpg"
+    },
+    {
+      "id": "training-webinars",
+      "title": "Training Webinars",
+      "description": "Join monthly training webinars covering market trends, sales strategies, and product updates. Recordings available for all partners.",
+      "category": "certification",
+      "link": "/training",
+      "image": "/images/webinars.jpg"
+    }
+  ]
+}
+

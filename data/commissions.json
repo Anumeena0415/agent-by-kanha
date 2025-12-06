@@ -1,0 +1,74 @@
+{
+  "tiers": [
+    {
+      "id": "tier-1",
+      "volumeRange": "$0 - $50K",
+      "commissionRate": "0.4%",
+      "example": "$200 on $50K sale",
+      "features": [
+        "Standard support",
+        "Marketing materials access",
+        "7-day payout"
+      ]
+    },
+    {
+      "id": "tier-2",
+      "volumeRange": "$50K - $150K",
+      "commissionRate": "0.6%",
+      "example": "$600 on $100K sale",
+      "features": [
+        "Priority support",
+        "Dedicated account manager",
+        "Marketing materials access",
+        "7-day payout",
+        "Early access to new listings"
+      ]
+    },
+    {
+      "id": "tier-3",
+      "volumeRange": "$150K - $500K",
+      "commissionRate": "0.8%",
+      "example": "$2,400 on $300K sale",
+      "features": [
+        "Premium support",
+        "Dedicated account manager",
+        "Custom marketing materials",
+        "7-day payout",
+        "Early access to new listings",
+        "Exclusive training sessions"
+      ]
+    },
+    {
+      "id": "tier-4",
+      "volumeRange": "$500K+",
+      "commissionRate": "1.0%",
+      "example": "$7,500 on $750K sale",
+      "features": [
+        "VIP support",
+        "Dedicated account manager",
+        "Custom marketing materials",
+        "7-day payout",
+        "Early access to new listings",
+        "Exclusive training sessions",
+        "Co-marketing opportunities",
+        "Trailing commission 0.25%"
+      ]
+    }
+  ],
+  "udsInfo": {
+    "title": "100% UDS Estamp Guarantee",
+    "description": "Every property sold through Vlands comes with a verified UDS (Undivided Share) Estamp, ensuring clear title and legal security for your clients.",
+    "benefits": [
+      "Title verification completed before listing",
+      "Legal documentation provided upfront",
+      "Zero title disputes",
+      "Faster closing process (average 5 days)"
+    ]
+  },
+  "payoutTerms": {
+    "standard": "7 business days",
+    "method": "Direct bank transfer",
+    "minimum": "$100"
+  }
+}
+

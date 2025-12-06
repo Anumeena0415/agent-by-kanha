@@ -1,0 +1,33 @@
+{
+  "markers": [
+    {
+      "id": "marker-1",
+      "title": "Future Development Zone",
+      "description": "Prime land parcels in high-growth development zones. Pre-approved for residential and commercial projects with excellent ROI potential.",
+      "position": [2, 0, -1],
+      "type": "development"
+    },
+    {
+      "id": "marker-2",
+      "title": "High-Growth Corridor",
+      "description": "Strategic locations along major infrastructure corridors. High appreciation potential with verified development plans and connectivity.",
+      "position": [-2, 0, 1],
+      "type": "corridor"
+    },
+    {
+      "id": "marker-3",
+      "title": "UDS Secured",
+      "description": "100% UDS Estamp verified properties with complete legal documentation. Zero title disputes, guaranteed ownership transfer.",
+      "position": [0, 0, 2],
+      "type": "uds"
+    },
+    {
+      "id": "marker-4",
+      "title": "Title Verified",
+      "description": "Fully verified titles with comprehensive legal clearance. All properties undergo rigorous title verification before listing.",
+      "position": [1.5, 0, -1.5],
+      "type": "title"
+    }
+  ]
+}
+

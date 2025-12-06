@@ -1,0 +1,29 @@
+{
+  "stats": [
+    {
+      "id": "commission",
+      "value": "0.4-1%",
+      "label": "Commission",
+      "suffix": ""
+    },
+    {
+      "id": "payout",
+      "value": "7",
+      "label": "Day Payout",
+      "suffix": "-day"
+    },
+    {
+      "id": "uds",
+      "value": "100%",
+      "label": "UDS Estamp",
+      "suffix": ""
+    },
+    {
+      "id": "closing",
+      "value": "5",
+      "label": "Minute Digital Closing",
+      "suffix": "-minute"
+    }
+  ]
+}
+
